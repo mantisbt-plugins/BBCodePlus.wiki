@@ -3,7 +3,7 @@ BBCodePlus
 BBCode plugin for Mantis BugTracker 1.2, 1.3 and 2.0.
 
 * See [BBCodePlus](https://github.com/mantisbt-plugins/BBCodePlus) for the Mantis 1.3 version.
-* See [1.2.x branch] (https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.2.x) for the Mantis 1.2 version.
+* See [1.2.x branch](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.2.x) for the Mantis 1.2 version.
 * See [2.0.x branch](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-2.0.x) for the Mantis 2.0 version.
 
 Incorporates the following configurable features:
