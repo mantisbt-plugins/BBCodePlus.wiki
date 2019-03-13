@@ -2,7 +2,7 @@ It seems this plugin is more widely used now than it was during its humble origi
 
 However this presents a challenge when managing and applying pull requests. The following is a guide on forking, developing, and ultimately issuing pull requests the BBCodePlus repository.
 
-**WARNING:** **NEVER** make changes or commits to your fork's local master branches. Doing so will break the synchronization with upstream. It should only be synchronized by pulling from upstream master; i.e. to synchronize your `master-2.0.x`, you would use:  `git pull upstream master-2.0.x` on top of your local `master-2.0.x` branch.
+**WARNING:** **NEVER make changes or commits to your fork's local master branches**. Doing so will break the synchronization with upstream. It should only be synchronized by pulling from upstream master; i.e. to synchronize your `master-2.0.x`, you would use:  `git pull upstream master-2.0.x` on top of your local `master-2.0.x` branch.
 
 The current masters for BBCode are:
 * [master](https://github.com/mantisbt-plugins/BBCodePlus/tree/master) - Support for Mantis version 1.3.x.
