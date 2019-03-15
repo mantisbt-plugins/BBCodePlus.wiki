@@ -66,7 +66,7 @@ git push origin master-2.0.x
 At this point we can create a development branch or a feature branch with the latest official changes. You can also apply the same changes into an existing develop/feat branch by executing:
 ```bash
 git checkout develop-2.0.x # or any other feature branch name
-git pull master-2.0.x
+git pull origin master-2.0.x
 ```
 However, you must **always** make sure your master has been synced to the upstream/master first. Also, there is a chance of more conflicts when merging a master branch into a feature branch because of changes already made to the branch. Conflict resolving may have to be done. There should seldom be any need to sync a development branch on top of a master.
 
