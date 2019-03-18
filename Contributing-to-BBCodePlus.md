@@ -2,13 +2,15 @@ It seems this plugin is more widely used now than it was during its humble origi
 
 However this presents a challenge when managing and applying pull requests. The following is a guide on forking, developing, and ultimately issuing pull requests the BBCodePlus repository.
 
-**WARNING:** **NEVER make changes or commits to your fork's local master branches**. Doing so will break the synchronization with upstream. It should only be synchronized by pulling from upstream master; (i.e. to synchronize your `master-2.0.x`, you would use:  `git pull upstream master-2.0.x` on top of your local `master-2.0.x` branch).
+**WARNING:** **NEVER make changes or commits to your fork's local master branches**. Doing so will break the synchronization with upstream. It should only be synchronized by pulling from upstream master; (i.e. to synchronize your `master`, you would use:  `git pull upstream master` on top of your local `master` branch).
 
 The current masters for BBCode are:
-* [master](https://github.com/mantisbt-plugins/BBCodePlus/tree/master) - Support for Mantis version 1.3.x.
-* [master-1.2.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.2.x) - Support for Mantis version 1.2.x.
-* [master-2.0.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-2.0.x) - Support for Mantis version 2.x
 
+| Branch                                                       | Description                                            |
+| ------------------------------------------------------------ | ------------------------------------------------------ |
+| [master](https://github.com/mantisbt-plugins/BBCodePlus)     | Support for MantisBT 2.x (current production version). |
+| [master-1.2.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.2.x) | Support for MantisBT 1.2.x (legacy).                   |
+| [master-1.3.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.3.x) | Support for MantisBT 1.3.x (legacy).                   |
 # Forking the main project
 You can fork the main organizational project by going to https://github.com/mantisbt-plugins/BBCodePlus and pressing the **Fork** button on the top right.
 
@@ -29,9 +31,9 @@ If the **origin** remote is not set, you can set it by executing:
 ```bash
 git remote add origin git@github.com:[USER]/BBCodePlus.git
 ```
-Then make sure that your local master branch is set to track the desired master at the origin (i.e. `master-2.0.x`):
+Then make sure that your local master branch is set to track the desired master at the origin (i.e. `master`):
 ```bash
-git branch -u origin/master-2.0.x
+git branch -u origin/master
 ```
 Now we need to set up our upstream, which is where our official project updates will be coming from. Execute the following in the master branch of your local clone.
 ```bash
@@ -51,22 +53,22 @@ upstream  https://github.com/mantisbt-plugins/BBCodePlus.git (push)
 # Syncing your fork's master to upstream.
 This is something you need to do **often**, preferably before starting work in a new feature branch. First we need to fetch the upstream changes into our current local master. 
 
-First, we need to make sure we are in our local **master** branch (i.e. `master-2.0.x`):
+First, we need to make sure we are in our local **master** branch (i.e. `master`):
 ```bash
-git checkout master-2.0.x
+git checkout master
 ```
 We can now pull the changes from upstream into our local master:
 ```bash
-git pull upstream master-2.0.x
+git pull upstream master
 ```
 After pulling the latest upstream into master, make sure to push the latest changes back up to your fork like so:
 ```bash
-git push origin master-2.0.x
+git push origin master
 ```
 At this point we can create a development branch or a feature branch with the latest official changes. You can also apply the same changes into an existing develop/feat branch by executing:
 ```bash
-git checkout develop-2.0.x # or any other feature branch name
-git pull origin master-2.0.x
+git checkout develop # or any other feature branch name
+git pull origin master
 ```
 However, you must **always** make sure your master has been synced to the upstream/master first. Also, there is a chance of more conflicts when merging a master branch into a feature branch because of changes already made to the branch. Conflict resolving may have to be done. There should seldom be any need to sync a development branch on top of a master.
 
@@ -75,16 +77,16 @@ After completing your changes in your development branch, you can then push such
 
 Make sure the pull request information set as follows:
 * base repository: `mantisbt-plugins/BBCodePlus`
-* base: [ your desired master, i.e. `master-2.0.x`]
+* base: [ your desired master, i.e. `master`]
 * head repository: `[USER]/BBCodePlus`
-* compare: [ your feature branch, i.e. `develop-2.0.x`, `feat-2.0.x-myfeature` ]
+* compare: [ your feature branch, i.e. `develop`, `feat-myfeature` ]
 
-After this, the project maintainers will process your pull request, either accepting it which will merge it into the main project, temporarily rejecting it, or closing it. If your PR is rejected due to incompatibility, you may be given a chance to correct and recommit to the same branch, this updating your PR, until compliant.
+After this, the project's maintainers will process your pull request, either accepting it which will merge it into the main project, temporarily rejecting it, or closing it. If your PR is rejected due to incompatibility, you may be given a chance to correct and recommit to the same branch, this updating your PR, until compliant.
 
 # Cleaning up and repeating the process
-Once your pull request has been accepted and merged into any of the main project's masters, you will need to repeat the process of syncing your project with **upstream/master-xxx**. (See above).
+Once your pull request has been accepted and merged into any of the main project's masters, you will need to repeat the process of syncing your project with **upstream/master**. (See above).
 
-It is also recommended to delete your **feature** branches once you are fully done with the feature so as to avoid clutter, but since it is your fork, that is up to you. You can leave **development** branches (i.e. ```develop-2.0.x```) active, as long as you keep them updated with the latest changes from master-xxx. Only remember that branching can get really complicated, really fast. Keep it simple.
+It is also recommended to delete your **feature** branches once you are fully done with the feature so as to avoid clutter, but since it is your fork, that is up to you. You can leave **development** branches (i.e. ```develop```) active, as long as you keep them updated with the latest changes from `master`. Only remember that branching can get really complicated, really fast. Keep it simple.
 
 Now, what was that number one rule?
 
