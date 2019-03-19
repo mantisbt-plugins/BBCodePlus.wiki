@@ -2,7 +2,7 @@ It seems this plugin is more widely used now than it was during its humble origi
 
 However this presents a challenge when managing and applying pull requests. The following is a guide on forking, developing, and ultimately issuing pull requests the BBCodePlus repository.
 
-**WARNING:** **NEVER make changes or commits to your fork's local master branches**. Doing so will break the synchronization with upstream. It should only be synchronized by pulling from upstream master; (i.e. to synchronize your `master`, you would use:  `git pull upstream master` on top of your local `master` branch).
+**WARNING:** **NEVER make changes or commits to your fork's local master branches**. Doing so will break the synchronization with upstream. It should only be synchronized by pulling from upstream master; (i.e. to synchronize your `master`, you would use:  `git pull upstream master` on top of your local `master` branch). Consequently, please do not issue pull requests from your fork's master to the upstream master.
 
 The current masters for BBCode are:
 
@@ -91,7 +91,7 @@ It is also recommended to delete your **feature** branches once you are fully do
 
 Now, what was that number one rule?
 
-**PLEASE NEVER COMMIT DIRECTLY TO ANY OF YOUR FORK'S MASTERS** :rage::sweat_smile:
+**PLEASE NEVER COMMIT DIRECTLY TO ANY OF YOUR FORK'S MASTERS OR ISSUE PULL REQUESTS FROM THEM** :rage::sweat_smile:
 
 
 
