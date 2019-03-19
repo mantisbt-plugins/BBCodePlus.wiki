@@ -1,53 +1,26 @@
 BBCodePlus
 =============
-BBCode plugin for Mantis BugTracker 1.2, 1.3 and 2.0.
+## Description
 
-* See [BBCodePlus](https://github.com/mantisbt-plugins/BBCodePlus) for the Mantis 1.3 version.
-* See [1.2.x branch](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.2.x) for the Mantis 1.2 version.
-* See [2.0.x branch](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-2.0.x) for the Mantis 2.0 version.
+BBCode plugin for Mantis BugTracker
 
 Incorporates the following configurable features:
 
 * Editor with toolbars and preview (using [jQuery MarkItUp](http://markitup.jaysalvat.com/home/)).
 * BBCode processing.
 * Syntax Highlighting (using [prismjs](http://prismjs.com/)).
+* Mostly compatible with the Mantis Formatting plugin (this means they can both be enabled, if desired).
+* NOTE: This plugin does **NOT** interact well with the **Markdown Processing** feature of the Mantis Formatting plugin. Disabling the functionality is advised.
 
-Screenshots:
+## Repository Information
 
-![Markup editor](https://raw.githubusercontent.com/mantisbt-plugins/BBCodePlus/master/Screen1.png)
+**NOTE:** BBCodePlus 2.x is now the **master** for the BBCodePlus project. Please **re-fork** or (carefully) **update** your fork (branch structure on upstream and origin).
 
-![Configuration](https://raw.githubusercontent.com/mantisbt-plugins/BBCodePlus/master/Screen2.png)
+| Branch                                                       | Description                                            |
+| ------------------------------------------------------------ | ------------------------------------------------------ |
+| [master](https://github.com/mantisbt-plugins/BBCodePlus)     | Support for MantisBT 2.x (current production version). |
+| [master-1.2.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.2.x) | Support for MantisBT 1.2.x (legacy).                   |
+| [master-1.3.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.3.x) | Support for MantisBT 1.3.x (legacy).                   |
+## Contributing to BBCodePlus
 
-![Configuration (2.0)](https://raw.githubusercontent.com/mantisbt-plugins/BBCodePlus/master-2.0.x/Screen2.png)
-
-Supported BBCode Tags
----------------------
-```
-[img][/img] - Images.
-[url][/url] - Links.
-[email][/email] - Email addresses.
-[color=red][/color] - Colored text.
-[highlight=yellow][/highlight] - Highlighted text.
-[size][/size] - Font size.
-[list][/list] - Lists.
-[list=1][/list] - Numbered lists (number is starting number).
-[*] - List items.
-[b][/b] - Bold.
-[u][/u] - underline
-[i][/i] - Italic.
-[s][/s] - Strikethrough.
-[left][/left] - Left align.
-[center][/center] - Center.
-[right][/right] - Right align.
-[justify][/justify] - Justify.
-[hr] - Horizontal rule.
-[sub][/sub] - Subscript.
-[sup][/sup] - Superscript.
-[table][/table] - Table.
-[table=1][/table] - Table with border of specified width.
-[tr][/tr] - Table row.
-[td][/td] - Table column.
-[code][/code] - Code block.
-[code=sql][/code] - Code block with language definition.
-[code start=3][/code] - Code block with line numbers starting at number.
-```
+If you would like to contribute to BBCode plus, please [read this guide first](https://github.com/mantisbt-plugins/BBCodePlus/wiki/Contributing-to-BBCodePlus).
