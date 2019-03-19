@@ -13,7 +13,8 @@ The current masters for BBCode are:
 | [master-1.3.x](https://github.com/mantisbt-plugins/BBCodePlus/tree/master-1.3.x) | Support for MantisBT 1.3.x (legacy).                   |
 # Forking the main project
 You can fork the main organizational project by going to https://github.com/mantisbt-plugins/BBCodePlus and pressing the **Fork** button on the top right.
-
+# Graphical representation of Git flow
+![Git flow](https://raw.githubusercontent.com/mantisbt-plugins/BBCodePlus/master/assets/git-flow.png)
 # Setting origin and upstream remotes
 The **origin** remote should be automatically set during the cloning of the forked repository. You can check it by executing the following on Git Bash:
 ```bash
